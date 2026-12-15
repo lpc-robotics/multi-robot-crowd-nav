@@ -6,6 +6,7 @@ find_package(hunav_msgs REQUIRED)
 find_package(geometry_msgs REQUIRED)
 find_package(std_msgs REQUIRED)
 rosidl_generate_interfaces(${PROJECT_NAME}
+  "msg/PeerBeacon.msg"
   "msg/BehaviorModifiers.msg" "msg/RobotInfluence.msg" "msg/InteractionForces.msg"
   "msg/BehaviorIntent.msg" "msg/MotionDiagnostic.msg"
   "srv/ComputeMultiAgents.srv" "srv/ComputeMultiAgentsV2.srv"

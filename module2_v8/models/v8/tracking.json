@@ -1,0 +1,10 @@
+{
+ "selected": "motion_0",
+ "params": {
+  "memory_s": 5.0,
+  "reach": 0.4,
+  "coast_vel_decay": 0.93,
+  "exclusion": 0.5,
+  "max_coast_s": 1.65
+ }
+}

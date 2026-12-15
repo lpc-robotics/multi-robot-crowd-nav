@@ -2,11 +2,12 @@
 
 Source workspace: `/home/lpc/workspace/arena5_multi_ws`.
 Current source branch: `feature/expressive-psychology-20261105`.
-Current source commit: `4db438ad59f3d0287688cc3923a1849c69844ad3`.
-Last source synchronization: 2026-11-06 (Asia/Shanghai).
+Last full platform import: `4db438ad59f3d0287688cc3923a1849c69844ad3`.
+Full platform synchronization: 2026-11-06 (Asia/Shanghai).
+Module II v8 update: `e1a1dc5d1718d4cff396d5241de30778ad544b0c`, 2026-12-15 (Asia/Shanghai).
 Initial snapshot: `f330dfcd29c6a1f711e3f091798e36852fac742d`, 2026-09-30.
 
-This independent repository publishes the tracked core source from that commit:
+This independent repository publishes the tracked core source from the full platform import:
 all eleven ROS packages, configuration, tests, build/run/validation scripts,
 baseline manifests, documentation, and compact historical evidence.
 
@@ -180,3 +181,14 @@ and incomplete performance baselines remain recorded as such. Default robot-clea
 record for crowd-response experiments, while strict is retained and old strict reports remain unchanged.
 No new GPU simulation is run for publication. Rebuild, regression, registry and hash checks are recorded
 in `evidence/publication_20261106/publication.json`.
+
+## 2026-12-15 · Module II v8
+
+Imported the tracked `module2_v8/` tree and the fixed-size peer message with its
+CMake registration from source commit `e1a1dc5d1718d4cff396d5241de30778ad544b0c`.
+These files keep the source bytes and modes. The [runtime guide](module2_v8/README.md)
+describes the isolated entry points, model weights, tests and required LiDAR inputs.
+The default platform launch is unchanged. This is a selective import onto the
+independent publication history. Training data, build products, logs, credentials
+and the source repository's development history are excluded. Publication does
+not establish GPU, navigation safety or closed-loop control acceptance.

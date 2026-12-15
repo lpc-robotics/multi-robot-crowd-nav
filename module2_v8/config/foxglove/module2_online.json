@@ -1,0 +1,91 @@
+{
+  "configById": {
+    "3D!module2_closed_loop": {
+      "title": "Module II · Helios 5515 · forecast + corridor",
+      "cameraState": {
+        "distance": 26,
+        "perspective": false,
+        "target": [
+          15,
+          11.5,
+          0
+        ]
+      },
+      "followTf": "map",
+      "topics": {
+        "/map": {
+          "visible": true
+        },
+        "/robot_1/module2/markers": {
+          "visible": true
+        },
+        "/robot_2/module2/markers": {
+          "visible": true
+        },
+        "/robot_1/module2/points_viz": {
+          "visible": true,
+          "pointSize": 5,
+          "colorMode": "flat",
+          "flatColor": "#2ee6ff"
+        },
+        "/robot_2/module2/points_viz": {
+          "visible": true,
+          "pointSize": 5,
+          "colorMode": "flat",
+          "flatColor": "#ff8cd1"
+        },
+        "/multirobot/module2/gt_markers": {
+          "visible": true
+        },
+        "/robot_1/lidar/points": {
+          "visible": false
+        },
+        "/robot_2/lidar/points": {
+          "visible": false
+        },
+        "/robot_1/lidar": {
+          "visible": false
+        },
+        "/robot_2/lidar": {
+          "visible": false
+        },
+        "/robot_1/module2/downstream": {
+          "visible": true
+        },
+        "/robot_2/module2/downstream": {
+          "visible": true
+        }
+      }
+    },
+    "RawMessages!robot1": {
+      "topicPath": "/robot_1/module2/state",
+      "title": "Robot 1 Module II State (posterior + SDE + Latency)"
+    },
+    "RawMessages!robot2": {
+      "topicPath": "/robot_2/module2/state",
+      "title": "Robot 2 Module II State (posterior + SDE + Latency)"
+    },
+    "RawMessages!psych_gt": {
+      "topicPath": "/multirobot/hunav/psychology",
+      "title": "Reference Psychology GT (toggleable)"
+    }
+  },
+  "layout": {
+    "direction": "row",
+    "splitPercentage": 70,
+    "first": "3D!module2_closed_loop",
+    "second": {
+      "direction": "column",
+      "splitPercentage": 42,
+      "first": "RawMessages!robot1",
+      "second": {
+        "direction": "column",
+        "splitPercentage": 70,
+        "first": "RawMessages!robot2",
+        "second": "RawMessages!psych_gt"
+      }
+    }
+  },
+  "globalVariables": {},
+  "userNodes": {}
+}

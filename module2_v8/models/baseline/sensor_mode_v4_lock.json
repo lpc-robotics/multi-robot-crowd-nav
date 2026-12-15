@@ -1,0 +1,364 @@
+{
+  "model": "sensor_mode_v4",
+  "features": [
+    "kf_speed",
+    "kf_speed_02s",
+    "kf_speed_05s",
+    "net_speed_10s",
+    "sustained_walk_speed",
+    "speed_drop_abs",
+    "speed_drop_rel",
+    "log_stop_dur",
+    "is_stopped_soft",
+    "stopped_before_8m",
+    "robot_dist",
+    "robot_close_kernel",
+    "min_path_dist_1s",
+    "radial_vel",
+    "closing_speed",
+    "drop_x_prior_closing",
+    "drop_x_novel_robot",
+    "log_robot_8m_age",
+    "log_close_dwell",
+    "front_pt_dist",
+    "cos_align_front_pt",
+    "abs_robot_lat",
+    "log_front_dwell",
+    "second_robot_prox",
+    "log_retreat_standoff_mem",
+    "drive_radial",
+    "log_drive_mag"
+  ],
+  "lags": [
+    0,
+    1,
+    4,
+    12,
+    30
+  ],
+  "file": "config/module2/sensor_mode_v4.npz",
+  "sha256": "8d24e1eed0d8fe391ee2af56bc0a13aaad35cfb197604a60331c26cce50cd2c2",
+  "calibration": {
+    "emission_temperature": 1.4,
+    "ctmc_strength": 0.25,
+    "surprised_logit_bias": -0.3,
+    "readout_temperature": 0.85
+  },
+  "splits": {
+    "train": 333,
+    "val": 80,
+    "test": 68
+  },
+  "validation_helios3d": {
+    "samples": 100478,
+    "accuracy": 0.8745,
+    "macro_f1": 0.7707,
+    "brier": 0.1865,
+    "nll": 0.3591,
+    "stop_fp_rate": 0.0263,
+    "stop_samples": 47250,
+    "classes": {
+      "Pass": {
+        "support": 60523,
+        "precision": 0.9234,
+        "recall": 0.8881,
+        "f1": 0.9054
+      },
+      "Surprised": {
+        "support": 5919,
+        "precision": 0.608,
+        "recall": 0.602,
+        "f1": 0.605
+      },
+      "Curious": {
+        "support": 30512,
+        "precision": 0.87,
+        "recall": 0.911,
+        "f1": 0.89
+      },
+      "Scared": {
+        "support": 2384,
+        "precision": 0.5502,
+        "recall": 0.7718,
+        "f1": 0.6425
+      },
+      "Threatening": {
+        "support": 1140,
+        "precision": 0.8179,
+        "recall": 0.8035,
+        "f1": 0.8106
+      }
+    },
+    "confusion": [
+      [
+        53749,
+        1594,
+        3623,
+        1385,
+        172
+      ],
+      [
+        1897,
+        3563,
+        414,
+        45,
+        0
+      ],
+      [
+        1920,
+        690,
+        27796,
+        74,
+        32
+      ],
+      [
+        524,
+        13,
+        7,
+        1840,
+        0
+      ],
+      [
+        115,
+        0,
+        109,
+        0,
+        916
+      ]
+    ]
+  },
+  "validation_clean": {
+    "samples": 116928,
+    "accuracy": 0.891,
+    "macro_f1": 0.7913,
+    "brier": 0.1614,
+    "nll": 0.3158,
+    "stop_fp_rate": 0.015,
+    "stop_samples": 54967,
+    "classes": {
+      "Pass": {
+        "support": 71163,
+        "precision": 0.9309,
+        "recall": 0.9036,
+        "f1": 0.917
+      },
+      "Surprised": {
+        "support": 7054,
+        "precision": 0.7502,
+        "recall": 0.649,
+        "f1": 0.696
+      },
+      "Curious": {
+        "support": 35044,
+        "precision": 0.8721,
+        "recall": 0.9244,
+        "f1": 0.8975
+      },
+      "Scared": {
+        "support": 2448,
+        "precision": 0.5839,
+        "recall": 0.7843,
+        "f1": 0.6695
+      },
+      "Threatening": {
+        "support": 1219,
+        "precision": 0.7464,
+        "recall": 0.8089,
+        "f1": 0.7764
+      }
+    },
+    "confusion": [
+      [
+        64300,
+        1019,
+        4298,
+        1250,
+        296
+      ],
+      [
+        2090,
+        4578,
+        357,
+        29,
+        0
+      ],
+      [
+        2059,
+        463,
+        32394,
+        89,
+        39
+      ],
+      [
+        512,
+        15,
+        1,
+        1920,
+        0
+      ],
+      [
+        112,
+        27,
+        94,
+        0,
+        986
+      ]
+    ]
+  },
+  "r4_test_helios3d": {
+    "samples": 56515,
+    "accuracy": 0.8717,
+    "macro_f1": 0.7869,
+    "brier": 0.1849,
+    "nll": 0.3521,
+    "stop_fp_rate": 0.0378,
+    "stop_samples": 15781,
+    "classes": {
+      "Pass": {
+        "support": 28066,
+        "precision": 0.8868,
+        "recall": 0.9212,
+        "f1": 0.9037
+      },
+      "Surprised": {
+        "support": 6941,
+        "precision": 0.7319,
+        "recall": 0.6166,
+        "f1": 0.6693
+      },
+      "Curious": {
+        "support": 19028,
+        "precision": 0.9085,
+        "recall": 0.9112,
+        "f1": 0.9098
+      },
+      "Scared": {
+        "support": 1565,
+        "precision": 0.8584,
+        "recall": 0.6856,
+        "f1": 0.7623
+      },
+      "Threatening": {
+        "support": 915,
+        "precision": 0.6124,
+        "recall": 0.7891,
+        "f1": 0.6896
+      }
+    },
+    "confusion": [
+      [
+        25853,
+        932,
+        757,
+        118,
+        406
+      ],
+      [
+        1741,
+        4280,
+        901,
+        18,
+        1
+      ],
+      [
+        973,
+        626,
+        17338,
+        41,
+        50
+      ],
+      [
+        476,
+        10,
+        6,
+        1073,
+        0
+      ],
+      [
+        110,
+        0,
+        83,
+        0,
+        722
+      ]
+    ]
+  },
+  "r4_test_clean": {
+    "samples": 64747,
+    "accuracy": 0.8941,
+    "macro_f1": 0.7981,
+    "brier": 0.1519,
+    "nll": 0.2908,
+    "stop_fp_rate": 0.0405,
+    "stop_samples": 17448,
+    "classes": {
+      "Pass": {
+        "support": 31387,
+        "precision": 0.9055,
+        "recall": 0.924,
+        "f1": 0.9147
+      },
+      "Surprised": {
+        "support": 8220,
+        "precision": 0.7883,
+        "recall": 0.6957,
+        "f1": 0.7391
+      },
+      "Curious": {
+        "support": 22606,
+        "precision": 0.9352,
+        "recall": 0.9449,
+        "f1": 0.94
+      },
+      "Scared": {
+        "support": 1589,
+        "precision": 0.8296,
+        "recall": 0.6589,
+        "f1": 0.7345
+      },
+      "Threatening": {
+        "support": 945,
+        "precision": 0.561,
+        "recall": 0.8074,
+        "f1": 0.662
+      }
+    },
+    "confusion": [
+      [
+        29003,
+        964,
+        708,
+        135,
+        577
+      ],
+      [
+        1763,
+        5719,
+        702,
+        36,
+        0
+      ],
+      [
+        634,
+        552,
+        21360,
+        40,
+        20
+      ],
+      [
+        522,
+        20,
+        0,
+        1047,
+        0
+      ],
+      [
+        107,
+        0,
+        71,
+        4,
+        763
+      ]
+    ]
+  }
+}

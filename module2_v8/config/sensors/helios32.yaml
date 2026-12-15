@@ -1,0 +1,99 @@
+# RoboSense Helios-32 3D LiDAR profiles for Isaac Sim & ROS 2 Module II perception.
+# Preserves Jackal's default hardware low mount (z_L ~= 0.35 m world height).
+# Switchable via launch arg `lidar_profile:=helios_5515` or `lidar_profile:=helios_1615`.
+
+default_profile: helios_5515
+
+profiles:
+  helios_5515:
+    description: "RoboSense Helios 5515 (32-beam, -55 deg to +15 deg, indoor robotics wide downward FOV)"
+    channels: 32
+    horizontal_samples: 900
+    scan_rate_hz: 10.0
+    range_min_m: 0.20
+    range_max_m: 20.0
+    range_resolution_m: 0.01
+    range_noise_stddev_m: 0.02
+    mount_z_offset_m: 0.0  # 0.0 = exact Jackal hardware low mount (~0.3485 m world Z)
+    upper_fov_deg: 15.0
+    lower_fov_deg: -55.0
+    # 32 non-uniform beams: dense near horizon/torso (-12..+15 deg), wide downward (-14.5..-55 deg)
+    elevation_deg:
+      - -55.0
+      - -50.0
+      - -45.0
+      - -40.5
+      - -36.0
+      - -31.5
+      - -27.5
+      - -23.5
+      - -20.0
+      - -17.0
+      - -14.5
+      - -12.0
+      - -10.5
+      - -9.0
+      - -7.5
+      - -6.0
+      - -4.5
+      - -3.5
+      - -2.5
+      - -1.5
+      - -0.5
+      - 0.5
+      - 1.5
+      - 3.0
+      - 4.5
+      - 6.0
+      - 7.5
+      - 9.0
+      - 10.5
+      - 12.0
+      - 13.5
+      - 15.0
+
+  helios_1615:
+    description: "RoboSense Helios 1615 (32-beam, -16 deg to +15 deg, 1-deg uniform vertical spacing)"
+    channels: 32
+    horizontal_samples: 900
+    scan_rate_hz: 10.0
+    range_min_m: 0.20
+    range_max_m: 20.0
+    range_resolution_m: 0.01
+    range_noise_stddev_m: 0.02
+    mount_z_offset_m: 0.0
+    upper_fov_deg: 15.0
+    lower_fov_deg: -16.0
+    elevation_deg:
+      - -16.0
+      - -15.0
+      - -14.0
+      - -13.0
+      - -12.0
+      - -11.0
+      - -10.0
+      - -9.0
+      - -8.0
+      - -7.0
+      - -6.0
+      - -5.0
+      - -4.0
+      - -3.0
+      - -2.0
+      - -1.0
+      - 0.0
+      - 1.0
+      - 2.0
+      - 3.0
+      - 4.0
+      - 5.0
+      - 6.0
+      - 7.0
+      - 8.0
+      - 9.0
+      - 10.0
+      - 11.0
+      - 12.0
+      - 13.0
+      - 14.0
+      - 15.0
