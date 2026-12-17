@@ -1,0 +1,4 @@
+method,n_heldout_windows,corridor_count_mae,corridor_mode_l1_error,unfavorable_burden_mae,wasserstein_w1_2s_m,median_eval_latency_ms,counterflow_speed_preservation_pct,occlusion_roi_error_reduction_pct
+v2_hybrid_rkhs,120,0.0898,0.6573,0.3013,0.1966,5.943,100.17,74.17
+first_order_grid_pde,120,0.1315,0.6676,0.3058,0.5142,24.879,67.26,0.0
+mode_agnostic_single_density,120,0.1112,0.5681,0.3325,0.215,4.537,100.17,0.0

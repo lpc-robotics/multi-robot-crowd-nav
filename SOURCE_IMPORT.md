@@ -192,3 +192,15 @@ The default platform launch is unchanged. This is a selective import onto the
 independent publication history. Training data, build products, logs, credentials
 and the source repository's development history are excluded. Publication does
 not establish GPU, navigation safety or closed-loop control acceptance.
+
+## 2026-12-17 · Module III v1
+
+Source snapshot `3c7419cb44986591e4ae1d0c5e3be7f1316e7394` from
+`arena5_module3_ws`. The [isolated package](module3_v1/README.md) preserves
+the field implementation, tests, models, and original Module III JSON, CSV
+and figure. The loader uses a locally built C++ kernel. The replay script
+uses relative paths, accepts an external R4 directory and checks sample counts.
+The [report](module3_v1/evidence/RESULT.md) describes retrospective corridor
+selection and the limits of the comparison. Raw R4 data, Module IV, runtime
+logs, compiled libraries and independent development history are excluded.
+This CPU evaluation does not establish GPU or closed-loop navigation acceptance.
